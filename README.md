@@ -131,4 +131,8 @@ MIT License — see `LICENSE`.
 =======
 # 4WD-Gesture-Controlled-Robot
 A hands-on robotics project where I built a 4WD robot car that can be controlled using hand gestures. It uses an Arduino Nano and NRF24L01 wireless modules to receive and transmit control signals. This project helped me explore embedded programming, wireless communication, Arduino and practical robotics.
+
+## 🎥 Project Demonstration
+
+[Watch my 4WD Gesture-Controlled Robot in action](https://youtube.com/shorts/ywaSR4d-ZbA)
 >>>>>>> 47d31f3e18abdbc086554f0d70febfd9093a26a8
