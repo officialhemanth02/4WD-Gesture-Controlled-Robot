@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 4WD Wireless Gesture-Controlled Robot
 
 A two-node wireless 4-wheel-drive (4WD) robot controlled by hand tilt using an **MPU6050 IMU** and **NRF24L01** 2.4 GHz radio (plus an optional **ESP32 + ESP-NOW** variant). Built with complementary filtering, proportional differential steering, smooth PWM ramping, and a 500 ms signal-loss failsafe watchdog.
@@ -127,3 +128,7 @@ Lift all 4 wheels off the table before testing wireless steering:
 ## License
 
 MIT License — see `LICENSE`.
+=======
+# 4WD-Gesture-Controlled-Robot
+A hands-on robotics project where I built a 4WD robot car that can be controlled using hand gestures. It uses an Arduino Nano and NRF24L01 wireless modules to receive and transmit control signals. This project helped me explore embedded programming, wireless communication, Arduino and practical robotics.
+>>>>>>> 47d31f3e18abdbc086554f0d70febfd9093a26a8
